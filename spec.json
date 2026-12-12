@@ -1,0 +1,105 @@
+{
+  "root": "Brief",
+  "components": {
+    "Brief": {
+      "signature": "Brief(title: string, summary: string, findings: Finding[], sources: SourceExcerpt[])",
+      "description": "The root file briefing. Summarize only the supplied document, not outside facts."
+    },
+    "Finding": {
+      "signature": "Finding(title: string, detail: string)",
+      "description": "One supported takeaway. Include a matching SourceExcerpt for important claims."
+    },
+    "SourceExcerpt": {
+      "signature": "SourceExcerpt(location: string, quote: string)",
+      "description": "An exact quote from the provided document, with its line number or range. Never invent a quote."
+    }
+  },
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "Brief": {
+        "$ref": "#/$defs/Brief"
+      },
+      "Finding": {
+        "$ref": "#/$defs/Finding"
+      },
+      "SourceExcerpt": {
+        "$ref": "#/$defs/SourceExcerpt"
+      }
+    },
+    "required": [
+      "Brief",
+      "Finding",
+      "SourceExcerpt"
+    ],
+    "additionalProperties": false,
+    "$defs": {
+      "Brief": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/Finding"
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/SourceExcerpt"
+            }
+          }
+        },
+        "required": [
+          "title",
+          "summary",
+          "findings",
+          "sources"
+        ],
+        "additionalProperties": false,
+        "description": "The root file briefing. Summarize only the supplied document, not outside facts."
+      },
+      "Finding": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "detail"
+        ],
+        "additionalProperties": false,
+        "description": "One supported takeaway. Include a matching SourceExcerpt for important claims."
+      },
+      "SourceExcerpt": {
+        "type": "object",
+        "properties": {
+          "location": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "location",
+          "quote"
+        ],
+        "additionalProperties": false,
+        "description": "An exact quote from the provided document, with its line number or range. Never invent a quote."
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+The preview reads selected documents in chat.
+Only the selected ZIP entries are shared.
+Reply downloads are available after the model responds.

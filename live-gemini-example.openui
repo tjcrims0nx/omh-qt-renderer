@@ -1,0 +1,36 @@
+root = Brief(
+    "Preview and Sharing Updates",
+    "Recent changes improve document handling in chat, selective sharing, and reply downloads.",
+    [f1, f2, f3],
+    [s1, s2, s3]
+)
+
+f1 = Finding(
+    "Document Preview in Chat",
+    "The preview feature is now capable of reading selected documents directly within the chat interface."
+)
+
+f2 = Finding(
+    "Selective ZIP Sharing",
+    "Privacy and control are enhanced by ensuring only the specifically selected ZIP entries are shared."
+)
+
+f3 = Finding(
+    "Deferred Reply Downloads",
+    "Downloads for replies become accessible only after the model has finished responding."
+)
+
+s1 = SourceExcerpt(
+    "Line 1",
+    "The preview now reads selected documents in chat."
+)
+
+s2 = SourceExcerpt(
+    "Line 2",
+    "Only the selected ZIP entries are shared."
+)
+
+s3 = SourceExcerpt(
+    "Line 3",
+    "Reply downloads are available after the model responds."
+)

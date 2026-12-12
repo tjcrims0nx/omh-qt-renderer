@@ -1,0 +1,5 @@
+root = Brief("Attachment privacy", "Three changes to the OpenMind Harness web preview.", [a, b], [s1, s2])
+a = Finding("Choose what leaves your device", "Open the ZIP locally and attach just the entries you select.")
+b = Finding("Keep useful results", "Download a reply or a code block from chat.")
+s1 = SourceExcerpt("Line 2", "Only the selected ZIP entries are shared.")
+s2 = SourceExcerpt("Line 3", "Reply downloads are available after the model responds.")
